@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <title>Personal Dashboard · Dejan</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Personal dashboard with tasks and notes built in vanilla JavaScript."
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>Personal Dashboard</h1>
+      <p class="muted">Tasks · Notes · (Timer, Weather – coming soon)</p>
+    </header>
+
+    <main class="dashboard">
+      <!-- LEFT: TODO -->
+      <section class="widget" id="todo-widget">
+        <header class="widget-header">
+          <h2>Tasks</h2>
+        </header>
+        <div class="widget-body">
+          <!-- JS će ubaciti formu + listu -->
+        </div>
+      </section>
+
+      <!-- RIGHT: NOTES -->
+      <section class="widget" id="notes-widget">
+        <header class="widget-header">
+          <h2>Notes</h2>
+        </header>
+        <div class="widget-body">
+          <!-- JS će ubaciti notes UI -->
+        </div>
+      </section>
+
+            <!-- TIMER (full width) -->
+      <section class="widget widget-wide" id="timer-widget">
+        <header class="widget-header">
+          <h2>Focus Timer</h2>
+        </header>
+        <div class="widget-body">
+          <!-- JS će ubaciti UI -->
+        </div>
+      </section>
+            <!-- WEATHER -->
+      <section class="widget widget-wide" id="weather-widget">
+        <header class="widget-header">
+          <h2>Weather</h2>
+        </header>
+        <div class="widget-body">
+          <!-- JS će ubaciti UI -->
+        </div>
+      </section>
+    </main>
+    
+    <footer class="footer">
+      <p class="muted">Built with vanilla JS · Dejan</p>
+    </footer>
+
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
